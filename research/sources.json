@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 4,
+    "cid": "5582478097846420504",
+    "name": "富山イタリアンmiyashita｜ 誕生日・記念日ランチ ディナー",
+    "address": "〒930-0025 富山県富山市日之出町４−２ 信開ウェラコート １０３",
+    "phone": "076-456-1084",
+    "hours": "昼12:00〜13:00／夜18:00〜22:30（夜の最終入店20:30）",
+    "closed": "不定休"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=5582478097846420504",
+    "https://www.sousaku-miyashita.com/",
+    "https://www.sousaku-miyashita.com/access.html",
+    "https://www.sousaku-miyashita.com/dinner.html",
+    "https://www.sousaku-miyashita.com/lunch.html",
+    "https://paypaygourmet.yahoo.co.jp/152318"
+  ],
+  "photoSource": {
+    "folder": "1KxH5hRV_ya2h_DnvIiOt4P8b6U3jNAx7",
+    "hero": {
+      "driveId": "1RDaQC2q0kwk3gObAqcDh0qmT2w_Q2b9e",
+      "title": "IMG_5945.JPG",
+      "width": 1600,
+      "height": 1066
+    },
+    "detail": {
+      "driveId": "1JO3qkqV1pAlvaouM2V3nlh_SJqV86PEh",
+      "title": "IMG_5942.JPG",
+      "width": 1600,
+      "height": 1066
+    }
+  },
+  "omissions": [
+    "ハレの日コース価格が公式ページ間で異なるため金額掲載を省略。",
+    "席料は公式500円と予約媒体660円が併存するため金額を省略し、別途かかることを明記。",
+    "キャンセル規定にコース別と思われる相違があり一律掲載しない。",
+    "公式Instagram未確認。AutoReserveは公式の指定先と確認できず、公式の電話予約を採用。",
+    "昼13時は公式でラストオーダーのため、終了時刻と混同せずL.O.13時と明記。昼の閉店時刻は構造化データで断定しない。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": false
+}
